@@ -543,4 +543,7 @@ return [
     'STAT_OJ60_C11' => '总场数 Suishou',
     'STAT_OJ60_C12' => '线上总场数 Suishou',
     'STAT_OJ60_C13' => '线上胜场 Suishou',
+    'STAT_OJ61_C01' => '总场数 QPgod',
+    'STAT_OJ61_C02' => '线上总场数 QPgod',
+    'STAT_OJ61_C03' => '线上胜场 QPgod',
 ];

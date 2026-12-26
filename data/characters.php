@@ -112,4 +112,5 @@ return [
     ['name' => 'Mimomo', 'games' => 'STAT_OJ59_C02', 'wins' => 'STAT_OJ59_C03', 'face' => 'mimomo', 'hyper' => 'gyaru', 'hyperY' => 65],
     ['name' => 'Suishou', 'games' => 'STAT_OJ60_C12', 'wins' => 'STAT_OJ60_C13', 'face' => 'suishou', 'hyper' => 'yukimura', 'hyperY' => 25],
     ['name' => 'Rinse', 'games' => 'STAT_OJ60_C02', 'wins' => 'STAT_OJ60_C03', 'face' => 'rinse', 'hyper' => 'ladypower', 'hyperY' => 64],
+    ['name' => 'QPgod', 'games' => 'STAT_OJ61_C02', 'wins' => 'STAT_OJ61_C03', 'face' => 'qpgod', 'hyper' => 'lovepudd', 'hyperY' => 16],
 ];
